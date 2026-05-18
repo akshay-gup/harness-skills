@@ -1,0 +1,34 @@
+{
+  "name": "harness-skills",
+  "version": "0.1.0",
+  "description": "Structured research skills for Codex and Ductor workflows.",
+  "author": {
+    "name": "akshay-gup",
+    "url": "https://github.com/akshay-gup"
+  },
+  "repository": "https://github.com/akshay-gup/harness-skills",
+  "keywords": [
+    "codex",
+    "skills",
+    "research",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Harness Skills",
+    "shortDescription": "Structured research workflows for Codex.",
+    "longDescription": "A skill bundle for structured research, citation handling, source quality checks, synthesis, and verification workflows.",
+    "developerName": "akshay-gup",
+    "category": "Productivity",
+    "capabilities": [
+      "Research",
+      "Verification"
+    ],
+    "websiteURL": "https://github.com/akshay-gup/harness-skills",
+    "defaultPrompt": [
+      "Run structured research on this question.",
+      "Verify citations and summarize source quality."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

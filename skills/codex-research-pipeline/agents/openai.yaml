@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Research Pipeline"
+  short_description: "Structured research with Codex as the LLM."
+  default_prompt: "Use $codex-research-pipeline to decide whether this needs external research, gather evidence, and synthesize a cited result."
