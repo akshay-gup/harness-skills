@@ -1,2 +1,2 @@
-# codex-skills
-Repository to store codex skills
+# harness-skills
+Repository to store harness skills
